@@ -1,6 +1,10 @@
 # Raindrop Bookmarks
 
-Synced: 2026-11-30T12:19:10.255Z
+Synced: 2026-12-01T02:33:50.247Z
+
+## [留言為父母領取訓練資料✅](https://www.facebook.com/reel/1665862231611576/?fs=e&mibextid=wwXIfr&fs=e)
+
+Created: 2026-11-30T17:55:07.913Z
 
 ## [https://fb.watch/L8rvNEt9CO/?mibextid=wwXIfr&fs=e](https://fb.watch/L8rvNEt9CO/?mibextid=wwXIfr&fs=e)
 
