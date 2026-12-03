@@ -1,6 +1,10 @@
 # Raindrop Bookmarks
 
-Synced: 2026-12-02T15:48:01.812Z
+Synced: 2026-12-03T17:31:04.167Z
+
+## [32 fields of mathematics explained one by one — from Euclidean Geometry to Category Theory. Every single branch of modern mathematics has its own distinct structure, equation, and 3D geometry: 01–07 Foundations: Geometry, Algebra, Calculus, Trigonometry, Number Theory, ProbabAll 32 fields of mathematics explained one by one — from Euclidean Geometry to Category Theory. Every single branch of modern mathematics has its own distinct structure, equation, and 3D geometry: 01–07 Foundations: Geometry, Algebra, Calculus, Trigonometry, Number Theory, Probability, StAll 32 fields of mathematics explained one by one — from Euclidean Geometry to Category Theory. Every single branch of modern mathematics has its own distinct structure, equation, and 3D geometry: 01–07 Foundations: Geometry, Algebra, Calculus, Trigonometry, Number Theory, Probability, Statistics 08–13 Structure: Linear Algebra, Graph Theory, Combinatorics, Topology, Set Theory, Logic 14–19 Dynamics: Differential Equations, Four...](https://www.facebook.com/reel/4673393939604635/?fs=e&mibextid=wwXIfr&fs=e)
+
+Created: 2026-12-03T16:49:14.267Z
 
 ## [留言為父母領取訓練資料✅](https://www.facebook.com/reel/1665862231611576/?fs=e&mibextid=wwXIfr&fs=e)
 
