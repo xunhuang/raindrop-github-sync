@@ -1,6 +1,10 @@
 # Raindrop Bookmarks
 
-Synced: 2026-12-06T13:11:52.174Z
+Synced: 2026-12-06T21:15:43.673Z
+
+## [想要平坦腹部，一套HIIT，在家就能高效刷脂，年前想要做出改变的兄弟姐妹，每天三轮跟着练起来#减肥 #居家锻炼 #自律 #瘦肚子 #核心力量训练](https://www.facebook.com/reel/1155071424068725/?fs=e&mibextid=wwXIfr&fs=e)
+
+Created: 2026-12-06T17:14:46.441Z
 
 ## [32 fields of mathematics explained one by one — from Euclidean Geometry to Category Theory. Every single branch of modern mathematics has its own distinct structure, equation, and 3D geometry: 01–07 Foundations: Geometry, Algebra, Calculus, Trigonometry, Number Theory, ProbabAll 32 fields of mathematics explained one by one — from Euclidean Geometry to Category Theory. Every single branch of modern mathematics has its own distinct structure, equation, and 3D geometry: 01–07 Foundations: Geometry, Algebra, Calculus, Trigonometry, Number Theory, Probability, StAll 32 fields of mathematics explained one by one — from Euclidean Geometry to Category Theory. Every single branch of modern mathematics has its own distinct structure, equation, and 3D geometry: 01–07 Foundations: Geometry, Algebra, Calculus, Trigonometry, Number Theory, Probability, Statistics 08–13 Structure: Linear Algebra, Graph Theory, Combinatorics, Topology, Set Theory, Logic 14–19 Dynamics: Differential Equations, Four...](https://www.facebook.com/reel/4673393939604635/?fs=e&mibextid=wwXIfr&fs=e)
 
