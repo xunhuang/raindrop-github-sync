@@ -1,6 +1,14 @@
 # Raindrop Bookmarks
 
-Synced: 2026-12-09T22:53:32.134Z
+Synced: 2026-12-10T10:52:59.935Z
+
+## [[Joints 16-21] The indexing hinge might be my favourite one yes! Should I make it into a fidget toy? 👀 As always, comment "JOINT" to get the print files for free. #3dprintinglife #3dprintingideas #3dprintingcommunity #3dprinting](https://www.facebook.com/reel/1687971226110721/?fs=e&mibextid=wwXIfr&fs=e)
+
+Created: 2026-12-10T06:53:11.488Z
+
+## [肩頸緊繃、上斜方肌硬梆梆？ 先別急著一直揉脖子！🙋‍♂️ 分享 3 個簡單的居家伸展小技巧，利用身體自重與牽引，幫助肩頸、肩胛周圍及背部慢慢放鬆。 ① 側向肩胛牽引 利用身體側彎與手臂延伸，帶動肩胛周圍及側背的伸展。 ② 雙側肩頸伸展 透過肩部與軀幹的姿勢調整，感受肩頸及上斜方肌周圍的延展。 ③ 上下肢對抗伸展 利用手腳延伸與軀幹前傾，增加身體後側的伸展感受。 📌 練習小提醒： ✔️ 動作慢慢做，不要急著追求角度。 ✔️ 感受到舒服的拉伸即可，不需要硬壓。 ✔️ 保持自然呼吸，不要憋氣。 ✔️ 如果出現麻、刺痛或明顯不適，請停止動作。 記住一件事： 肩頸緊，不代表問題一定只在肩頸。 肩胛活動、胸背張力與身體協調，都可能影響肩頸的活動感受。 平常適度活動，加上適合自己的伸展，讓身體不要一直處於緊繃狀態。 如果你也常常肩頸卡卡，收藏起來，有空跟著做做看！ 📍 Awei 運動按摩 痠痛是結果，我們更在意背後的原因。 #高雄運動按摩 #肩頸放鬆 #肩胛活動 #伸展教學 #筋膜放鬆 #健身乾貨 #Awei運動按摩](https://www.facebook.com/reel/1124601020580497/?fs=e&mibextid=wwXIfr&fs=e)
+
+Created: 2026-12-10T06:47:16.296Z
 
 ## [想要平坦腹部，一套HIIT，在家就能高效刷脂，年前想要做出改变的兄弟姐妹，每天三轮跟着练起来#减肥 #居家锻炼 #自律 #瘦肚子 #核心力量训练](https://www.facebook.com/reel/1155071424068725/?fs=e&mibextid=wwXIfr&fs=e)
 
