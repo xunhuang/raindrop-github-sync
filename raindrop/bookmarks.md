@@ -1,6 +1,6 @@
 # Raindrop Bookmarks
 
-Synced: 2026-12-10T10:52:59.935Z
+Synced: 2026-12-11T03:56:14.527Z
 
 ## [[Joints 16-21] The indexing hinge might be my favourite one yes! Should I make it into a fidget toy? 👀 As always, comment "JOINT" to get the print files for free. #3dprintinglife #3dprintingideas #3dprintingcommunity #3dprinting](https://www.facebook.com/reel/1687971226110721/?fs=e&mibextid=wwXIfr&fs=e)
 
