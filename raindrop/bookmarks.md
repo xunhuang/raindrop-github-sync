@@ -1,8 +1,12 @@
 # Raindrop Bookmarks
 
-Synced: 2026-12-25T00:05:05.361Z
+Synced: 2026-12-25T05:46:09.645Z
 
-## [https://www.facebook.com/reel/1076119025445519/?fs=e&mibextid=wwXIfr&fs=e](https://www.facebook.com/reel/1076119025445519/?fs=e&mibextid=wwXIfr&fs=e)
+## [9 Must-Hike Trails in Sedona AZ Including Vultee Arch and Cathedral Rock](https://www.facebook.com/reel/1125569020395507/?fs=e&mibextid=wwXIfr&fs=e)
+
+Created: 2026-12-25T04:06:47.304Z
+
+## [5 Utah Hikes With Unreal Rock Formations Like Crocodiles and Hoodoos](https://www.facebook.com/reel/1076119025445519/?fs=e&mibextid=wwXIfr&fs=e)
 
 Created: 2026-12-25T00:04:54.464Z
 
