@@ -1,6 +1,6 @@
 # Raindrop Bookmarks
 
-Synced: 2026-12-27T16:10:03.916Z
+Synced: 2026-12-27T20:37:44.046Z
 
 ## [9 Must-Hike Trails in Sedona AZ Including Vultee Arch and Cathedral Rock](https://www.facebook.com/reel/1125569020395507/?fs=e&mibextid=wwXIfr&fs=e)
 
